@@ -1,0 +1,22 @@
+# Arama profili. Kullanmak için:  cp profile.example.yaml profile.yaml
+# (profile.yaml dosyası .env gibi kişiseldir; isterseniz git'e eklemeyebilirsiniz.)
+
+# true: Konumu uyan (LOCATIONS) TÜM yeni ilanlar gönderilir.
+#       Aşağıdaki kelimeler ve geri bildirimleriniz yalnızca SIRALAMAYI etkiler.
+# false: Yalnızca ilgi alanlarına / olumlu kelimelere uyan ilanlar gönderilir.
+tum_ilanlar: true
+
+# İlgilendiğiniz alanlar (LLM puanlamasında kullanılır). Örnek: ["muhasebe", "turizm"]
+ilgi_alanlari: []
+
+# İlanda geçerse puanı artıran kelimeler.
+olumlu_anahtar_kelimeler: []
+
+# İlanda geçerse ilan HİÇ gönderilmez (tum_ilanlar: true olsa bile).
+haric_anahtar_kelimeler: []
+
+# Bu şirketlerin ilanları gönderilmez.
+haric_sirketler: []
+
+# LLM'e iletilecek serbest notlar. Örnek: "Hafta sonu çalışmak istemiyorum."
+notlar: ""
